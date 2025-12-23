@@ -1,0 +1,19 @@
+# Yocto Build Artifacts
+build/
+!build/conf/local.conf
+!build/conf/bblayers.conf
+downloads/
+sstate-cache/
+tmp/
+
+# Python artifacts
+__pycache__/
+*.pyc
+
+# IDEs
+.vscode/
+.idea/
+
+# Misc
+*.swp
+*~
